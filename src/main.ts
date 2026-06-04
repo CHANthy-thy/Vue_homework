@@ -1,5 +1,5 @@
 import { createApp } from 'vue'
-import TaskManagerApp from './TaskManagerApp.vue'
+import StudentScoreTracking from './StudentScoreTracking.vue'
 import "@/assets/css/main.css"
 
-createApp(TaskManagerApp).mount('#app')
+createApp(StudentScoreTracking).mount('#app')

@@ -1,5 +1,6 @@
 ﻿<script setup lang="ts">
 import { ref, computed, watch } from "vue";
+import StudentScoreTracking from './StudentScoreTracking.vue';
 
 interface Transaction {
   id: number;
@@ -149,6 +150,8 @@ watch(isOverBudget, (status) => {
         <strong>{{ budgetStatus }}</strong>
       </article>
     </section>
+
+    <StudentScoreTracking />
 
     <section class="content-grid">
       <section class="panel panel-form">
